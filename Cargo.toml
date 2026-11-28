@@ -1,0 +1,11 @@
+[package]
+name = "TEMPERATURE"
+version = "1.0.0"
+edition = "2024"
+
+[[bin]]
+name = "TEMPERATURE"
+target = "src/main.rs"
+
+[dependencies]
+clearscreen = "3.0.0"
